@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GyaanGuru App</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+h1 {
+  color: #22c55e;
+  margin-top: 20px;
+}
+
+.card {
+  background: #1e293b;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  background: #22c55e;
+  color: white;
+  font-size: 16px;
+}
+</style>
+
+<script>
+function show(page){
+  let pages = document.getElementsByClassName("page");
+  for(let i=0;i<pages.length;i++){
+    pages[i].style.display="none";
+  }
+  document.getElementById(page).style.display="block";
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>📚 GyaanGuru App</h1>
+
+<!-- HOME -->
+<div id="home" class="page card">
+
+<h2>Select Class</h2>
+
+<button onclick="show('c6')">Class 6</button>
+<button onclick="show('c7')">Class 7</button>
+<button onclick="show('c8')">Class 8</button>
+<button onclick="show('c9')">Class 9</button>
+<button onclick="show('c10')">Class 10</button>
+<button onclick="show('c11')">Class 11</button>
+<button onclick="show('c12')">Class 12</button>
+
+</div>
+
+<!-- CLASS 6 -->
+<div id="c6" class="page card" style="display:none">
+<h2>Class 6 Science</h2>
+<p>Chapter: Food - Where Does It Come From?</p>
+<button onclick="show('home')">Back</button>
+</div>
+
+<!-- CLASS 7 -->
+<div id="c7" class="page card" style="display:none">
+<h2>Class 7 Science</h2>
+<p>Chapter: Nutrition in Plants</p>
+<button onclick="show('home')">Back</button>
+</div>
+
+<!-- CLASS 8 -->
+<div id="c8" class="page card" style="display:none">
+<h2>Class 8 Science</h2>
+<p>Chapter: Crop Production</p>
+<button onclick="show('home')">Back</button>
+</div>
+
+<!-- CLASS 9 -->
+<div id="c9" class="page card" style="display:none">
+<h2>Class 9</h2>
+<p>Science + IT + Tourism</p>
+<button onclick="show('home')">Back</button>
+</div>
+
+<!-- CLASS 10 -->
+<div id="c10" class="page card" style="display:none">
+<h2>Class 10</h2>
+<p>Life Processes</p>
+<button onclick="show('home')">Back</button>
+</div>
+
+<!-- CLASS 11 -->
+<div id="c11" class="page card" style="display:none">
+<h2>Class 11</h2>
+<p>Science / Commerce / Arts</p>
+<button onclick="show('home')">Back</button>
+</div>
+
+<!-- CLASS 12 -->
+<div id="c12" class="page card" style="display:none">
+<h2>Class 12</h2>
+<p>Science / Commerce / Arts + IT + Tourism</p>
+<button onclick="show('home')">Back</button>
+</div>
+
+</body>
+</html>
